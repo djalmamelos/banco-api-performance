@@ -18,7 +18,6 @@ export const options = {
 export default function () {
     const url = 'http://localhost:3000/login';
     const payload = JSON.stringify(postLogin);
-    console.log(postLogin);
     const params = { headers: { 'Content-Type': 'application/json' } };
 
     const res = http.post(url, payload, params);
